@@ -1,0 +1,8 @@
+{
+  "name": "AttritionLens: HR Attrition Story Desk",
+  "description": "Executive HR employee attrition analytics and business storytelling workspace for Bennett University BBA Semester 5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
